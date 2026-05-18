@@ -1,0 +1,6 @@
+{
+	"imports": {
+		"deno-dom": "jsr:@b-fuze/deno-dom@^0.1.56",
+		"posthtml": "npm:posthtml@^0.16.7"
+	}
+}
