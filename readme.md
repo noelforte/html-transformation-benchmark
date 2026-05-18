@@ -1,5 +1,7 @@
 Quick benchmark comparing `deno-dom` and `posthtml`, run against a sample HTML page as well as the Lume homepage.
 
+Sample results:
+
 ```console
 deno bench -A main.ts
     CPU | Apple M1 Max
